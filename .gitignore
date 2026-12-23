@@ -1,0 +1,20 @@
+# Keil MDK build artifacts & user-specific UI configs
+OBJ/*
+!OBJ/BKM32.hex
+**/Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.htm
+*.lnp
+*.dep
+*.lst
+*.map
+*.build_log.htm
+*.uvguix.*
+*.bak
+JLinkLog.txt
+.claude/
+.DS_Store
+Thumbs.db
